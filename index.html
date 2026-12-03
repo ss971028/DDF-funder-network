@@ -33,6 +33,7 @@ svg{display:block;width:100%;height:auto;touch-action:none}
 #info{font-size:13px;color:var(--fg2);min-height:44px;margin:6px 0 10px;line-height:1.5}
 .note{font-size:12px;color:var(--fg3);line-height:1.6;margin:0 0 6px;max-width:75ch}
 .note a{color:var(--fg2)}
+.about{margin:36px 0 0;border-top:1px solid var(--line);padding-top:16px;max-width:75ch}.about h2{font-size:14px;font-weight:500;margin:0 0 6px}.about p{font-size:12px;color:var(--fg3);line-height:1.6;margin:0 0 6px}.about a{color:var(--fg2)}
 </style>
 <main>
 <h1>DDF funder network</h1>
@@ -40,6 +41,7 @@ svg{display:block;width:100%;height:auto;touch-action:none}
 <div class="tl"><button id="play" type="button">▶ Play</button><span id="lo">2008</span><div class="rng"><div class="trk"></div><div class="selbar" id="selbar"></div><input id="rlo" type="range" min="2008" max="2026" step="1" value="2008" aria-label="Start year"><input id="rhi" type="range" min="2008" max="2026" step="1" value="2026" aria-label="End year"></div><span id="hi">2026</span></div></div>
 <div id="stage"><div id="wrap"><svg id="sv" viewBox="0 0 960 680" role="img" aria-label="Spring layout network of funders connected to the Doris Duke Foundation, colored by program"></svg><div id="tip"></div><div id="yr" aria-live="polite"></div><div id="counts"><button type="button" id="cf"></button><button type="button" id="cp"></button></div><div id="zc"><button type="button" id="zreset">Reset</button><button type="button" class="sq" id="zin" aria-label="Zoom in">+</button><button type="button" class="sq" id="zout" aria-label="Zoom out">−</button></div></div><aside id="panel" hidden></aside></div>
 <div id="info" hidden></div>
+<section class="about"><h2>About this data</h2><p>Funders and programs come from the Doris Duke Foundation website and public announcements of co-funded grant programs. Node size reflects each funder's endowment; line thickness reflects program size.</p><p><a href="transcript.html" target="_blank" rel="noopener">How Claude built this network visualization?</a></p></section>
 </main>
 <script>
 const CV={'Arts':'var(--arts)','Child Well-being':'var(--child)','Environment':'var(--env)','Medical Research':'var(--med)','Cross-program':'var(--cross)','Multiple programs':'var(--fg2)'};
